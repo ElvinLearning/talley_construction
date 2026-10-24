@@ -30,8 +30,8 @@ python3 -m http.server 8765
 ## Still to do
 
 - [ ] `brand.html`: the logo refresh concept page for Anthony. The mark SVGs are done (`assets/brand/mark-refined*.svg`). The page still needs a current-vs-refined comparison, lockups, a small-size test, palette, type, and mockups (business card, jobsite fence banner, social avatar).
-- [ ] Higgsfield, which has to use the **second Higgsfield account** for credits (the client's instruction). Possible uses:
-  - upscale the 850px project photos 2x for crisper full-bleed use
+- [ ] Higgsfield, which has to use the **second Higgsfield account** for credits (the client's instruction). Reach it through the Composio `higgsfield_mcp` toolkit, account `higgsfield_mcp_unoped-sorage` (alias `account-2`, Creator plan). Possible uses:
+  - [x] upscale the project photos 2x. Done 2026-10-24: 24 images went through the ByteDance upscaler at 4K and were downsampled to `*@2x.webp` (1700px; Anthony's portrait 820px). They are wired in through `srcset`, and the before/after slider uses the @2x files directly. Cost: 48 credits. The originals are unchanged. The marquee images also have `srcset`, but at 340px wide the browser rarely needs the 2x file.
   - photoreal brand mockups (truck wrap, jobsite signage) for the logo concept
   - an OG/social cover image
 - [ ] Connect the contact form to a real backend (Formspree, Netlify Forms or similar).
